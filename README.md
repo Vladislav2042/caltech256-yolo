@@ -1,5 +1,7 @@
 # YOLOv8 on Caltech256 + Unity Drone Bridge
 
+**English** | [Русский](README.ru.md)
+
 Fine-tuning YOLOv8 on **Caltech256** (256 object categories, ~30 000 images) and wiring the resulting
 detector into two real consumers: a live IP-camera feed with an on-screen HUD, and a Flask service that
 accepts video frames from a Unity client and returns detections as JSON.
